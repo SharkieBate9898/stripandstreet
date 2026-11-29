@@ -10,6 +10,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
+| 4d | GTA 6 Cars in Real Life: The JDM Cars and What Inspired Them | gta 6 jdm cars (+ "gta 6 cars") | car-culture | Not checked |
 | 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | Not checked |
 | 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | Not checked |
 | 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
@@ -55,6 +56,14 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 42 | Best Car Detailing Kits for Beginners | best car detailing kit for beginners | gear-and-parts | Not checked |
 | 43 | How to Read a Dyno Sheet | how to read a dyno sheet | how-to | Not checked |
 | 44 | Ford Ranger as a Project Truck: Buyer's Guide | ford ranger project truck | buyers-guides | Not checked |
+
+### Notes for 4d (GTA 6 JDM cars), requested by Jake
+- Companion to the GTA 6 muscle car post (/gta-6-muscle-cars-real-life/). Same format and voice: a quick list up top, then one section per pair, then a short wrap-up on why it matters to real car people.
+- Compare 4–6 GTA VI JDM / Japanese-inspired cars with the real cars they resemble. Likely candidates from past GTA games include the Annis Elegy (Nissan Skyline GT-R), Dinka Jester (Toyota Supra), Karin Futo (Toyota AE86), Annis ZR350 (Mazda RX-7), Dinka RT3000 (Honda S2000) and Karin Sultan (Subaru Impreza WRX), but only include cars that reliable, current sources confirm are in GTA VI. If fewer than 4 are confirmed, skip this topic and take the next one.
+- Rockstar doesn't name real inspirations, so say a car "looks inspired by" or "is clearly based on" the real one, never that it is licensed.
+- For each pair, cover what the game copies and what it changes, plus real-car facts (years, engine, power) checked against current sources. Where it fits, add a line on what the real car costs today or why it's a good project car, and link to related posts (e.g. /s2000-ap1-vs-ap2/ for the S2000).
+- Link to the GTA 6 muscle car post, and add a link back to this new post from that one.
+- Photos: hero image and real-car images come from Unsplash under the free license, as usual, with credits. Do NOT use GTA screenshots, Rockstar artwork or images from any other site.
 
 ### Notes for 4c (GTA 6 muscle cars), requested by Jake (done, published Nov 22, 2026)
 - GTA VI came out November 19, 2026. Compare 4–6 GTA VI muscle cars with the real cars they resemble, starting with the Vapid Dominator vs the Ford Mustang.
