@@ -93,7 +93,7 @@ If you're going to do track days or serious autocross, this comes before power:
 
 ## Step 5: Power (yes, finally)
 
-Here's the truth: **intakes and exhausts on a naturally aspirated Miata mostly add sound**, not speed. That's fine if you want the noise. Just don't expect a big difference.
+Here's the truth: **intakes and exhausts on a naturally aspirated Miata mostly add sound**, not speed. That's fine if you want the noise. Just don't expect a big difference. (We dug into the dyno numbers in [do cold air intakes work?](/do-cold-air-intakes-work/))
 
 Real power gains come from:
 

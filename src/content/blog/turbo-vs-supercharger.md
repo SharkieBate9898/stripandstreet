@@ -22,7 +22,7 @@ faq:
     a: "It depends heavily on the car. As of November 2026, ProCharger lists complete 2018–2023 Mustang GT kits starting at $7,249, and Flyin' Miata lists its Stage 1 turbo system for the 2006–2015 Miata from $5,399. Budget extra for installation, supporting parts and a dyno session."
 ---
 
-Sooner or later every build hits the same wall: you've done the intake, the exhaust, the tune, and the car still isn't as fast as you want. That's when people start pricing forced induction, and the first question is always the same. **Turbo or supercharger?**
+Sooner or later every build hits the same wall: you've done the [intake](/do-cold-air-intakes-work/), the exhaust, the tune, and the car still isn't as fast as you want. That's when people start pricing forced induction, and the first question is always the same. **Turbo or supercharger?**
 
 Both do the same basic job. They cram more air into the engine than it could pull in on its own, so it can burn more fuel and make more power. The difference is what drives them, and that one difference changes everything about how the car feels, how hard the install is, and what it costs.
 
