@@ -1,5 +1,5 @@
 ---
-title: "Honda S2000 AP1 vs AP2: Which One to Buy in 2026 (Real Prices)"
+title: "Honda S2000 AP1 vs AP2: Which One to Buy in 2027 (Real Prices)"
 description: "AP1 revs to 9,000 rpm; AP2 has more torque and calmer handling. Year-by-year differences, problems to check and what S2000s sell for in 2026."
 pubDate: 2026-11-05
 updatedDate: 2026-11-29
