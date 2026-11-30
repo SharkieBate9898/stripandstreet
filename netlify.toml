@@ -35,3 +35,28 @@
   to = "/"
   status = 301
   force = true
+
+# Old Shopify store URLs (products, collections, store pages) go to the homepage
+[[redirects]]
+  from = "/products/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/collections/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cart"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/*"
+  to = "/"
+  status = 301
+  force = true
