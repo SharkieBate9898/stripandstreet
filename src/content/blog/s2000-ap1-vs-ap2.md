@@ -1,8 +1,8 @@
 ---
-title: "Honda S2000 AP1 vs AP2: Differences, Years and Which to Buy"
-description: "Honda S2000 AP1 (2000–2003) vs AP2 (2004–2009): engine, handling and year-by-year differences, common problems and 2026 prices."
+title: "Honda S2000 AP1 vs AP2: Which One to Buy in 2026 (Real Prices)"
+description: "AP1 revs to 9,000 rpm; AP2 has more torque and calmer handling. Year-by-year differences, problems to check and what S2000s sell for in 2026."
 pubDate: 2026-11-05
-updatedDate: 2026-11-18
+updatedDate: 2026-11-29
 category: buyers-guides
 tags: [honda, s2000, buyers-guide, roadster]
 keyword: "s2000 ap1 vs ap2"

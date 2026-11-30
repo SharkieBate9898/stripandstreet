@@ -79,6 +79,24 @@ const ogImage = new URL(image, Astro.site).href;
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', gaId);
+          // Affiliate click tracking: sends an "affiliate_click" event (a key event in GA)
+          // for links through CJ (Tire Rack etc.) or Amazon.
+          var AFF = /(jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com|tkqlhce\.com|amzn\.to|amazon\.com)/;
+          document.addEventListener('click', function (e) {
+            var a = e.target.closest && e.target.closest('a[href]');
+            if (!a || !AFF.test(a.hostname)) return;
+            var merchant = /amzn|amazon/.test(a.hostname) ? 'amazon' : 'cj';
+            try {
+              var dest = new URL(a.href).searchParams.get('url');
+              if (dest) merchant = new URL(dest).hostname.replace(/^www\./, '').split('.')[0];
+            } catch (err) {}
+            gtag('event', 'affiliate_click', {
+              merchant: merchant,
+              link_text: (a.textContent || '').trim().slice(0, 100),
+              page_path: location.pathname,
+              transport_type: 'beacon'
+            });
+          }, true);
         </script>
       </Fragment>
     )}
