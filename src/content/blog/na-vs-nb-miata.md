@@ -1,7 +1,8 @@
 ---
-title: "NA vs NB Miata: Which One Should You Buy?"
-description: "Pop-ups or a stiffer chassis? We compare the NA and NB Mazda Miata on engines, handling, rust, problems and what they actually cost in 2026."
+title: "NA vs NB Miata: Which to Buy, What Breaks and Real Prices"
+description: "Pop-ups or a stiffer chassis? NA vs NB Mazda Miata compared on engines, handling, rust, common problems and what clean examples sell for."
 pubDate: 2026-11-05
+updatedDate: 2026-12-01
 category: buyers-guides
 tags: [mazda, miata, buyers-guide, roadster, project-car]
 keyword: "na vs nb miata"

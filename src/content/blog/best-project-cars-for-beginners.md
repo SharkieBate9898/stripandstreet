@@ -1,8 +1,8 @@
 ---
-title: "Best First Project Cars for Beginners (2026 Prices)"
-description: "The best first project cars for beginners: cheap to buy, easy to wrench on and backed by huge parts support. Real 2026 prices included."
+title: "5 Best Project Cars for Beginners (Cheap to Buy, Easy to Fix)"
+description: "Miata, E46, 350Z, Mustang GT or Civic? The best first project cars, what each one costs and which ones to avoid as a beginner."
 pubDate: 2026-11-05
-updatedDate: 2026-11-18
+updatedDate: 2026-12-01
 category: buyers-guides
 tags: [project-car, beginner, budget, buyers-guide]
 keyword: "best project cars for beginners"

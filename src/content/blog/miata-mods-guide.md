@@ -1,7 +1,8 @@
 ---
-title: "Miata Mods Guide: The Best Upgrades for NA, NB and ND"
-description: "The Miata mods that actually make a difference, in the right order: tires, brakes, suspension, safety and power, for NA, NB and ND Miatas."
+title: "Best Miata Mods in Order: What to Upgrade First (NA, NB, ND)"
+description: "The Miata mods that actually make a difference, in the order to do them: tires, brakes, suspension, safety, then power. For NA, NB and ND."
 pubDate: 2026-11-05
+updatedDate: 2026-12-01
 category: gear-and-parts
 tags: [mazda, miata, mods, suspension, project-car]
 keyword: "miata mods"

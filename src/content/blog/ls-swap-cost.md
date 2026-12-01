@@ -1,7 +1,8 @@
 ---
-title: "How Much Does an LS Swap Cost? A Real-World Budget Breakdown"
-description: "What an LS swap really costs in 2026: engine, wiring, mounts, fuel, cooling and labor, with junkyard, mid-range and crate-engine budgets."
+title: "LS Swap Cost: Real Budgets From $3,500 to $25,000+"
+description: "What an LS swap really costs: engine, wiring, mounts, fuel, cooling and labor. Junkyard 5.3, mid-range and crate LS3 budgets with real prices."
 pubDate: 2026-11-15
+updatedDate: 2026-12-01
 category: builds
 tags: [ls-swap, engine-swap, v8, budget, project-car, chevrolet]
 keyword: "ls swap cost"
