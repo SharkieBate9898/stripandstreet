@@ -17,6 +17,9 @@ const blog = defineCollection({
     heroAlt: z.string().min(1, 'Describe the photo in heroAlt'),
     heroCredit: z.string().min(1, 'Credit the photographer in heroCredit'),
     heroCreditUrl: z.string().url().optional(),
+    // Where the hero photo came from. "unsplash" (default) or "own" for Strip and Street's own photos
+    // (see /public/photos/README.md). Own photos are credited without "on Unsplash".
+    heroSource: z.enum(['unsplash', 'own']).default('unsplash'),
     // Optional crop focus for the hero photo, as a CSS object-position (e.g. "center 70%").
     heroPosition: z.string().optional(),
     featured: z.boolean().default(false),

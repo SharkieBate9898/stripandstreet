@@ -5,7 +5,7 @@ import PostCard from '../components/PostCard.astro';
 import Newsletter from '../components/Newsletter.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { render } from 'astro:content';
-import { SITE, categoryBySlug } from '../consts';
+import { SITE, AUTHOR, categoryBySlug } from '../consts';
 import { getPosts, related, formatDate, readingTime, type Post } from '../lib/posts';
 
 export async function getStaticPaths() {
@@ -33,7 +33,7 @@ const schema: object[] = [
     image: [new URL(image, Astro.site).href],
     datePublished: d.pubDate.toISOString(),
     dateModified: (d.updatedDate ?? d.pubDate).toISOString(),
-    author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    author: { '@type': 'Person', name: AUTHOR.name, url: `${SITE.url}/author/${AUTHOR.slug}/`, jobTitle: AUTHOR.role, worksFor: { '@type': 'Organization', name: SITE.name, url: SITE.url } },
     publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/logo-square.png` } },
     mainEntityOfPage: url,
     articleSection: cat.name,
@@ -81,7 +81,7 @@ const share = {
       <p class="dek">{d.description}</p>
       <p class="meta">
         <a class="cat-chip" href={`/category/${cat.slug}/`}>{cat.name}</a>
-        <span>By Strip and Street</span>
+        <span>By <a class="byline" href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a></span>
         <time datetime={d.pubDate.toISOString()}>{formatDate(d.pubDate)}</time>
         {d.updatedDate && <span>Updated <time datetime={d.updatedDate.toISOString()}>{formatDate(d.updatedDate)}</time></span>}
         <span>{readingTime(body)} min read</span>
@@ -91,7 +91,7 @@ const share = {
     <div class="wrap hero">
       <PostArt title={d.title} category={d.category} image={d.heroImage} alt={d.heroAlt} position={d.heroPosition} size="hero" eager />
       {d.heroCredit && (
-        <p class="credit">Photo: {d.heroCreditUrl ? <a href={d.heroCreditUrl} rel="noopener" target="_blank">{d.heroCredit}</a> : d.heroCredit} on Unsplash</p>
+        <p class="credit">Photo: {d.heroCreditUrl ? <a href={d.heroCreditUrl} rel="noopener" target="_blank">{d.heroCredit}</a> : d.heroCredit} {d.heroSource === 'own' ? '' : 'on Unsplash'}</p>
       )}
     </div>
 
@@ -145,6 +145,15 @@ const share = {
 
         {d.tags.length > 0 && <p class="tags">{d.tags.map((t) => <span>#{t}</span>)}</p>}
 
+        <aside class="author-box" aria-label="About the author">
+          {AUTHOR.photo ? <img src={AUTHOR.photo} alt={AUTHOR.name} width="72" height="72" loading="lazy" /> : <span class="author-initials" aria-hidden="true">{AUTHOR.name.split(' ').map((w) => w[0]).join('')}</span>}
+          <div>
+            <p class="eyebrow">Written by</p>
+            <p class="author-name"><a href={`/author/${AUTHOR.slug}/`}>{AUTHOR.name}</a> <span>{AUTHOR.role}, {SITE.name}</span></p>
+            <p class="author-bio">{AUTHOR.short}</p>
+          </div>
+        </aside>
+
         <div class="nl"><Newsletter /></div>
       </div>
 
@@ -194,6 +203,16 @@ const share = {
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
   .tags span { font-family: var(--font-mono); font-size: 12px; color: var(--chalk-mute); background: var(--asphalt-2); padding: 4px 9px; border-radius: 3px; }
   .nl { margin-top: 48px; }
+  .byline { color: var(--chalk); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .byline:hover { color: var(--signal); }
+  .author-box { display: flex; gap: 18px; align-items: flex-start; margin-top: 40px; padding: 22px; background: var(--asphalt-2); border: 1px solid var(--line); border-radius: var(--radius); }
+  .author-box img, .author-initials { width: 72px; height: 72px; border-radius: 50%; flex: none; object-fit: cover; }
+  .author-initials { display: grid; place-items: center; background: var(--signal); color: var(--chalk); font-family: var(--font-mono); font-weight: 700; font-size: 22px; }
+  .author-box .eyebrow { margin: 0 0 4px; }
+  .author-name { margin: 0; font-weight: 700; font-size: 19px; }
+  .author-name a { text-decoration: none; color: var(--chalk); }
+  .author-name span { display: block; font-weight: 400; font-size: 13px; font-family: var(--font-mono); color: var(--chalk-mute); margin-top: 2px; }
+  .author-bio { margin: 10px 0 0; color: var(--chalk-dim); font-size: 15.5px; }
   .rail .sticky { position: sticky; top: 100px; display: grid; gap: 22px; }
   .rail .eyebrow { margin: 0; color: var(--signal); }
   .rail :global(.desc) { display: none; }

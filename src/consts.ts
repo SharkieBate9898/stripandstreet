@@ -15,6 +15,23 @@ export const SITE = {
   instagram: 'https://www.instagram.com/stripandstreet',
 };
 
+// Author shown on every post (byline, author box, author page and Google's article data).
+// Add a photo by putting a square image in /public (e.g. /jake.jpg) and setting photo.
+export const AUTHOR = {
+  name: 'Jake Johnson',
+  slug: 'jake-johnson',
+  role: 'Founder & Editor',
+  photo: '',
+  short:
+    'Jake Johnson founded Strip and Street in 2019 and grew it to more than 150,000 followers across Instagram and Facebook. He writes the site’s buyer’s guides, cost breakdowns and how-tos, and checks every price against real listings and sales.',
+  // Longer bio for the author page. Each string is a paragraph.
+  bio: [
+    'Jake Johnson founded Strip and Street in 2019 as a place to celebrate the cars people actually build, from driveway projects to budget track cars. It grew into a community of more than 150,000 enthusiasts across Instagram and Facebook.',
+    'On the site, Jake writes buyer’s guides, cost breakdowns and how-tos for people building something of their own. Every price in a Strip and Street guide is checked against real listings, sales results or published price guides, with the source and date named.',
+    'He’s based in Virginia. Got a correction, a build to feature or a question? Use the contact page.',
+  ],
+};
+
 // Kit (kit.com) signup form. This is the URL inside action="..." in the form's
 // HTML embed code (Kit → Landing pages & forms → your form → Publish → HTML).
 // When set, every newsletter box on the site sends signups to Kit.

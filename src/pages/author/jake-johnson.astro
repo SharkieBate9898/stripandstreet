@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { SITE, AUTHOR } from '../../consts';
+import { getPosts } from '../../lib/posts';
+
+const posts = await getPosts();
+const url = `${SITE.url}/author/${AUTHOR.slug}/`;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: AUTHOR.name,
+    url,
+    jobTitle: AUTHOR.role,
+    description: AUTHOR.short,
+    worksFor: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    sameAs: [SITE.instagram, SITE.facebook],
+    ...(AUTHOR.photo ? { image: `${SITE.url}${AUTHOR.photo}` } : {}),
+  },
+};
+---
+<Base title={`${AUTHOR.name}, ${AUTHOR.role}`} description={AUTHOR.short}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <div class="wrap author">
+    <header class="head">
+      {AUTHOR.photo ? <img src={AUTHOR.photo} alt={AUTHOR.name} width="120" height="120" /> : <span class="initials" aria-hidden="true">{AUTHOR.name.split(' ').map((w) => w[0]).join('')}</span>}
+      <div>
+        <p class="eyebrow">{AUTHOR.role}, {SITE.name}</p>
+        <h1 class="display">{AUTHOR.name}</h1>
+      </div>
+    </header>
+    <div class="prose bio">
+      {AUTHOR.bio.map((p) => <p>{p}</p>)}
+      <p><a href="/contact/">Contact Jake</a> · <a href={SITE.instagram} rel="noopener">Instagram</a> · <a href={SITE.facebook} rel="noopener">Facebook</a></p>
+    </div>
+    <h2 class="display list-title">Posts by {AUTHOR.name.split(' ')[0]}</h2>
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  </div>
+</Base>
+<style>
+  .author { padding-top: clamp(32px, 6vw, 72px); }
+  .head { display: flex; gap: 24px; align-items: center; max-width: 780px; }
+  .head img, .initials { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex: none; }
+  .initials { display: grid; place-items: center; background: var(--signal); color: var(--chalk); font-family: var(--font-mono); font-weight: 700; font-size: 36px; }
+  h1 { font-size: clamp(44px, 7vw, 80px); margin: 6px 0 0; }
+  .bio { max-width: 720px; margin-top: 32px; }
+  .list-title { font-size: clamp(32px, 4vw, 48px); margin: 56px 0 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px; }
+</style>

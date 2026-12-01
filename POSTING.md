@@ -40,3 +40,10 @@ Avoid reusing a photo that another post already uses.
 - Run `npm run build`. If it fails, fix it. **Never publish a post when the build fails.**
 - Commit and push to GitHub. Netlify publishes automatically.
 - Write a 2–3 sentence Facebook caption with the post link.
+
+
+## Photos: use our own first
+Before picking an Unsplash photo, check `public/photos/photos.json`. If one of Strip and Street's own photos shows the car or subject of the post, use it as the hero (set `heroSource: own` and the credit from photos.json; see public/photos/README.md) and use any other relevant ones inside the post. Only fall back to Unsplash when nothing there fits. Never caption a photo as a car it doesn't show.
+
+## Author
+Posts are bylined to Jake Johnson automatically (src/consts.ts, AUTHOR). Write in first person plural ("we") as before, but where Jake has given first-hand notes for a topic (see "Jake's notes" in content-plan.md, if present), work them in as his experience, e.g. "When Jake shopped NBs, ...". Never invent first-hand experience.
