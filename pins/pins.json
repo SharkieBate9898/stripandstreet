@@ -630,7 +630,7 @@
   {
     "id": "gta-6-muscle-cars-real-life-3",
     "post": "gta-6-muscle-cars-real-life",
-    "board": "muscle-car-culture",
+    "board": "gta-6-cars",
     "style": "light",
     "layout": "big",
     "kicker": "Muscle Car History",
@@ -643,8 +643,8 @@
     "cta": "Read the guide",
     "title": "GTA 6 Muscle Cars vs Real Muscle Cars",
     "description": "GTA 6 muscle cars compared with the real Mustang, Challenger, Chevelle, Charger and Firebird, with real-world horsepower and history.",
-    "status": "queued",
-    "publishedOn": null,
+    "status": "live",
+    "publishedOn": "2026-12-04",
     "photo": false
   },
   {
