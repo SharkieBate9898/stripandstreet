@@ -10,7 +10,6 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
-| 4d | GTA 6 Cars in Real Life: The JDM Cars and What Inspired Them | gta 6 jdm cars (+ "gta 6 cars") | car-culture | Not checked |
 | 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | Not checked |
 | 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | Not checked |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
@@ -69,7 +68,7 @@ These are "link magnet" posts: original price data other sites, forums and repor
 - **14a (first-year cost):** line-item year-one budget for a $5,000–$8,000 project car: tax/title/registration (use Virginia as the worked example and say so), insurance range, baseline maintenance (fluids, belts, brakes), tires, a repair buffer and basic tools. Cite every price. Link to /best-project-cars-for-beginners/ and /ls-swap-cost/.
 - Tire, brake and tool items can use Tire Rack affiliate links per POSTING.md.
 
-### Notes for 4d (GTA 6 JDM cars), requested by Jake
+### Notes for 4d (GTA 6 JDM cars), requested by Jake (done, published Dec 4, 2026)
 - Companion to the GTA 6 muscle car post (/gta-6-muscle-cars-real-life/). Same format and voice: a quick list up top, then one section per pair, then a short wrap-up on why it matters to real car people.
 - Compare 4–6 GTA VI JDM / Japanese-inspired cars with the real cars they resemble. Likely candidates from past GTA games include the Annis Elegy (Nissan Skyline GT-R), Dinka Jester (Toyota Supra), Karin Futo (Toyota AE86), Annis ZR350 (Mazda RX-7), Dinka RT3000 (Honda S2000) and Karin Sultan (Subaru Impreza WRX), but only include cars that reliable, current sources confirm are in GTA VI. If fewer than 4 are confirmed, skip this topic and take the next one.
 - Rockstar doesn't name real inspirations, so say a car "looks inspired by" or "is clearly based on" the real one, never that it is licensed.
@@ -93,6 +92,7 @@ These are "link magnet" posts: original price data other sites, forums and repor
 
 | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|
+| [GTA 6 Cars in Real Life: The JDM Cars](/gta-6-jdm-cars-real-life/) | gta 6 jdm cars | car-culture | Not checked |
 | [Do Cold Air Intakes Work?](/do-cold-air-intakes-work/) | what cold air intake do / do cold air intakes work | gear-and-parts | 4,400 / 7 |
 | [Subaru BRZ vs Mazda Miata](/brz-vs-miata/) | brz vs miata | buyers-guides | 480 / 22 |
 | [GTA 6 Cars in Real Life: The Muscle Cars](/gta-6-muscle-cars-real-life/) | gta 6 cars | car-culture | 3,600 / 32 (pre-launch data) |
