@@ -111,6 +111,48 @@ const share = {
         )}
 
         <div class="prose"><Content /></div>
+        <script>
+          // Affiliate links, made easier to spot:
+          // 1. Any table whose first column links to a store gets a "Check price" button column.
+          // 2. In-text affiliate links get a small store arrow (styled below).
+          const AFF = /(jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com|tkqlhce\.com|amzn\.to|amazon\.com)/;
+          const store = (a) => {
+            try { const d = new URL(a.href).searchParams.get('url'); if (d && /tirerack/.test(d)) return 'Tire Rack'; } catch {}
+            return /amzn|amazon/.test(a.hostname) ? 'Amazon' : '';
+          };
+          document.querySelectorAll('.prose table').forEach((table) => {
+            const rows = [...table.querySelectorAll('tbody tr')];
+            const links = rows.map((r) => { const a = r.cells[0] && r.cells[0].querySelector('a[href]'); return a && AFF.test(a.hostname) ? a : null; });
+            if (!links.some(Boolean)) return;
+            const head = table.querySelector('thead tr');
+            if (head) head.appendChild(Object.assign(document.createElement('th'), { textContent: '', className: 'price-col' }));
+            rows.forEach((r, i) => {
+              const td = document.createElement('td'); td.className = 'price-col';
+              const src = links[i];
+              if (src) {
+                const b = src.cloneNode(false);
+                b.className = 'price-btn';
+                b.dataset.product = src.textContent.trim();
+                const s = store(src);
+                b.textContent = 'Check price';
+                if (s) b.setAttribute('aria-label', `Check price on ${s}: ${src.textContent.trim()}`);
+                td.appendChild(b);
+                // Phones: the same button sits under the product name instead of in its own column.
+                const m = b.cloneNode(true); m.classList.add('price-btn-inline');
+                src.parentElement.appendChild(m);
+              }
+              r.appendChild(td);
+            });
+          });
+          // Wide tables scroll sideways on phones instead of stretching the page.
+          document.querySelectorAll('.prose table').forEach((t) => {
+            const w = document.createElement('div'); w.className = 'table-scroll';
+            t.before(w); w.appendChild(t);
+          });
+          document.querySelectorAll('.prose p a[href], .prose li a[href]').forEach((a) => {
+            if (AFF.test(a.hostname)) a.classList.add('aff');
+          });
+        </script>
 
         {toc.length >= 4 && (
           <div class="nl-mid" id="nl-mid-wrap" hidden><Newsletter compact id="nl-mid" /></div>
@@ -217,6 +259,22 @@ const share = {
   .rail .eyebrow { margin: 0; color: var(--signal); }
   .rail :global(.desc) { display: none; }
   .rail :global(h3) { font-size: 19px; }
+  .prose :global(.price-btn) {
+    display: inline-block; white-space: nowrap; padding: 6px 11px; border-radius: 4px;
+    background: var(--signal); color: var(--signal-ink); text-decoration: none;
+    font-family: var(--font-body); font-weight: 700; font-size: 13px; letter-spacing: 0.02em;
+  }
+  .prose :global(.price-btn::after) { content: ' →'; }
+  .prose :global(.price-btn:hover) { background: #ff2a2a; color: var(--signal-ink); }
+  .prose :global(td.price-col), .prose :global(th.price-col) { width: 1%; text-align: right; }
+  .prose :global(a.aff) { text-decoration-color: var(--amber); }
+  .prose :global(a.aff::after) { content: '↗'; font-size: 0.75em; margin-left: 2px; color: var(--amber); }
+  .prose :global(.price-btn-inline) { display: none; }
+  .prose :global(.table-scroll) { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  @media (max-width: 600px) {
+    .prose :global(td.price-col), .prose :global(th.price-col) { display: none; }
+    .prose :global(.price-btn-inline) { display: table; margin-top: 8px; padding: 5px 9px; font-size: 12px; }
+  }
   .prose :global(a[href='#affiliate']) {
     text-decoration: none; color: var(--amber); border-bottom: 1px dashed var(--amber);
   }
