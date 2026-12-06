@@ -12,7 +12,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 |---|---|---|---|---|
 | 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads (+ "how to change brake pads and rotors" 1,300 / 31, "how to change brake pads on car" 880 / 11) | how-to | 6,600 / 28, Ubersuggest Dec 5 (main phrase switched at Jake's request; keep "and rotors" in the title) |
 | M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
-| 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | 40 / 25, Ubersuggest Dec 5 (very low search) |
+| 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | 1,000 / 33, Ubersuggest Dec 5 (+ "best sleeper cars under 5k" 140 / 25; moved up Dec 5 at Jake's request) |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
 | 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
 | M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | 720 / 37 (muscle, requested by Jake) |
@@ -60,7 +60,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 38 | How to Prep Your Car for Winter Storage | how to store a car for winter | how-to | Not checked |
 | 39 | Mazda RX-8 Buyer's Guide: Is It Worth the Risk? | rx8 buyers guide | buyers-guides | Not checked |
 | 40 | C10 Truck LS Swap Cost | ls swap cost c10 | builds | 30–40 / 14 |
-| 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | 1,000 / 33, Ubersuggest Dec 5 (+ "best sleeper cars under 5k" 140 / 25) |
+| 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | 40 / 25, Ubersuggest Dec 5 (very low search; moved back Dec 5 at Jake's request) |
 | 42 | Best Car Detailing Kits for Beginners | best car detailing kit for beginners | gear-and-parts | Not checked |
 | 43 | How to Read a Dyno Sheet | how to read a dyno sheet | how-to | Not checked |
 | 44 | Ford Ranger as a Project Truck: Buyer's Guide | ford ranger project truck | buyers-guides | Not checked |
