@@ -10,9 +10,9 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
-| 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | Not checked |
+| 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | 1,300 / 31 (+ "how to change brake pads" 6,600 / 28, "how to change brake pads on car" 880 / 11), Ubersuggest Dec 5 |
 | M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
-| 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | Not checked |
+| 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | 40 / 25, Ubersuggest Dec 5 (very low search) |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
 | 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
 | M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | 720 / 37 (muscle, requested by Jake) |
