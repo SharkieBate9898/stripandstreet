@@ -11,25 +11,30 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
 | 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | Not checked |
+| M1 | Fox Body Mustang Buyer's Guide: Common Problems and What to Check | fox body mustang buyers guide (+ "fox body mustang common problems") | buyers-guides | Not checked (muscle, requested by Jake) |
 | 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | Not checked |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
 | 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
+| M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | Not checked (muscle, requested by Jake) |
 | 7 | Nissan 350Z Buyer's Guide: Common Problems and What to Check | 350z common problems | buyers-guides | 50 / 19–25 |
+| M3 | Coyote Swap Cost: What It Really Takes to Swap a Ford 5.0 | coyote swap cost | builds | Not checked (muscle, requested by Jake) |
 | 8 | Best Budget Track Day Brake Pads | best track day brake pads | gear-and-parts | Not checked |
-| 8a | S2000 Prices: What AP1 and AP2 Models Actually Sell For | s2000 price | buyers-guides | 590 / 32 (data post, see notes) |
+| 16 | Mustang S197 vs S550: Which GT Should You Buy? | s197 vs s550 | buyers-guides | Not checked (muscle, moved up at Jake's request) |
 | 9 | How Much Does a Track Day Cost? | track day cost | how-to | Not checked |
+| 8a | S2000 Prices: What AP1 and AP2 Models Actually Sell For | s2000 price | buyers-guides | 590 / 32 (data post, see notes) |
 | 10 | Cars and Coffee Etiquette: How Not to Be That Guy | cars and coffee etiquette | car-culture | Not checked |
 | 10a | What Is a Cat-Back Exhaust, and Is It Worth It? | cat back exhaust (+ "what is a cat back exhaust" 2,900 / 17) | gear-and-parts | 14,800 / 12 |
 | 11 | E46 BMW 330i Common Problems and What to Check Before Buying | e46 330i problems | buyers-guides | Not checked |
 | 11a | What Is E85? Pros, Cons and What It Costs | what is e85 gas (+ "what is e85" 6,600 / 27, "cost of e85" 4,400 / 15) | how-to | 12,100 / 19 |
 | 11b | Nissan 350Z Prices: What Each Year and Trim Sells For | 350z price | buyers-guides | 1,000 / 41 (data post, see notes) |
 | 12 | Best Torque Wrenches for DIY Car Work | best torque wrench for cars | gear-and-parts | Not checked |
+| M4 | Chevy Camaro 5th Gen (2010–2015) Common Problems and What to Check | 5th gen camaro problems | buyers-guides | Not checked (muscle, requested by Jake) |
 | 13 | How to Plan a Budget Car Build, Step by Step | how to plan a car build | how-to | Not checked |
 | 14 | Toyota 86 / Subaru BRZ First Mods on a Budget | brz first mods | builds | Not checked |
 | 14a | The Real First-Year Cost of a Cheap Project Car | project car cost (+ "cost of owning a project car") | how-to | 10 / 13 (low search; built to be linked and cited, see notes) |
+| M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | Not checked (muscle, requested by Jake) |
 | 15 | What Is JDM? Car Culture Explained | what is jdm | car-culture | Not checked (big sites compete) |
 | 15a | What Does a Downpipe Do? Catted vs Catless Explained | downpipe (+ "catless downpipe" 5,400 / 14) | gear-and-parts | 9,900 / 21 |
-| 16 | Mustang S197 vs S550: Which GT Should You Buy? | s197 vs s550 | buyers-guides | Not checked |
 | 17 | Best Floor Jacks and Jack Stands for Home Garages | best floor jack for home garage | gear-and-parts | Not checked |
 | 18 | How to Bleed Your Brakes (One-Person and Two-Person Methods) | how to bleed brakes | how-to | Not checked |
 | 19 | Honda Civic Si Generations Explained: Which One to Buy | best civic si generation | buyers-guides | Not checked |
@@ -59,6 +64,14 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 42 | Best Car Detailing Kits for Beginners | best car detailing kit for beginners | gear-and-parts | Not checked |
 | 43 | How to Read a Dyno Sheet | how to read a dyno sheet | how-to | Not checked |
 | 44 | Ford Ranger as a Project Truck: Buyer's Guide | ford ranger project truck | buyers-guides | Not checked |
+
+### Notes for muscle car posts (M1–M5 and #16), requested by Jake Dec 5, 2026
+- Jake asked for more muscle car coverage. Keep these spread out (roughly one in every 2–3 posts) and keep rotating categories.
+- Same rules as every post: check specs, years and prices against current sources, say "as of <month year>" for prices, never guess.
+- Buyer's guides (M1, M4, #16, M5): common problems by year, what to check on a test drive, which years/engines to look for, and what clean examples sell for now with sources.
+- M2 (muscle vs pony car): plain-language explainer with real examples on both sides; link to /gta-6-muscle-cars-real-life/.
+- M3 (Coyote swap): line-item cost breakdown in the style of /ls-swap-cost/ and link to it; cite every price.
+- Link muscle posts to each other once more than one is published, and to /gta-6-muscle-cars-real-life/ where it fits.
 
 ### Notes for data posts (6b, 8a, 11b, 14a), planned Dec 1, 2026
 These are "link magnet" posts: original price data other sites, forums and reporters can cite. Every number must come from a public source checked at writing time, with the source and month named next to it. Never estimate a price without saying it is our estimate and how we got it.
