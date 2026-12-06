@@ -11,15 +11,15 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
 | 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | Not checked |
-| M1 | Fox Body Mustang Buyer's Guide: Common Problems and What to Check | fox body mustang buyers guide (+ "fox body mustang common problems") | buyers-guides | Not checked (muscle, requested by Jake) |
+| M1 | Fox Body Mustang Buyer's Guide: Common Problems and What to Check | fox body mustang buyers guide (+ "fox body mustang common problems") | buyers-guides | Ubersuggest Dec 5: no data for exact phrase; "fox body mustang" 74,000 / 42, "fox body mustang years" 1,600 / 44 (muscle, requested by Jake) |
 | 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | Not checked |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
 | 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
-| M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | Not checked (muscle, requested by Jake) |
+| M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | 720 / 37 (muscle, requested by Jake) |
 | 7 | Nissan 350Z Buyer's Guide: Common Problems and What to Check | 350z common problems | buyers-guides | 50 / 19–25 |
-| M3 | Coyote Swap Cost: What It Really Takes to Swap a Ford 5.0 | coyote swap cost | builds | Not checked (muscle, requested by Jake) |
+| M3 | Coyote Swap Cost: What It Really Takes to Swap a Ford 5.0 | coyote swap cost | builds | no data for exact phrase; "coyote swap" 880 / 31, "coyote swap into fox body" 880 / 18 (muscle, requested by Jake) |
 | 8 | Best Budget Track Day Brake Pads | best track day brake pads | gear-and-parts | Not checked |
-| 16 | Mustang S197 vs S550: Which GT Should You Buy? | s197 vs s550 | buyers-guides | Not checked (muscle, moved up at Jake's request) |
+| 16 | Mustang S197 vs S550: Which GT Should You Buy? | s197 vs s550 | buyers-guides | 260 / 18 (muscle, moved up at Jake's request) |
 | 9 | How Much Does a Track Day Cost? | track day cost | how-to | Not checked |
 | 8a | S2000 Prices: What AP1 and AP2 Models Actually Sell For | s2000 price | buyers-guides | 590 / 32 (data post, see notes) |
 | 10 | Cars and Coffee Etiquette: How Not to Be That Guy | cars and coffee etiquette | car-culture | Not checked |
@@ -28,11 +28,11 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 11a | What Is E85? Pros, Cons and What It Costs | what is e85 gas (+ "what is e85" 6,600 / 27, "cost of e85" 4,400 / 15) | how-to | 12,100 / 19 |
 | 11b | Nissan 350Z Prices: What Each Year and Trim Sells For | 350z price | buyers-guides | 1,000 / 41 (data post, see notes) |
 | 12 | Best Torque Wrenches for DIY Car Work | best torque wrench for cars | gear-and-parts | Not checked |
-| M4 | Chevy Camaro 5th Gen (2010–2015) Common Problems and What to Check | 5th gen camaro problems | buyers-guides | Not checked (muscle, requested by Jake) |
+| M4 | Chevy Camaro 5th Gen (2010–2015) Common Problems and What to Check | 5th gen camaro problems | buyers-guides | no data for exact phrase; "5th gen camaro" 14,800 / 17, "5th gen camaro vs 6th gen" 390 / 32 (muscle, requested by Jake) |
 | 13 | How to Plan a Budget Car Build, Step by Step | how to plan a car build | how-to | Not checked |
 | 14 | Toyota 86 / Subaru BRZ First Mods on a Budget | brz first mods | builds | Not checked |
 | 14a | The Real First-Year Cost of a Cheap Project Car | project car cost (+ "cost of owning a project car") | how-to | 10 / 13 (low search; built to be linked and cited, see notes) |
-| M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | Not checked (muscle, requested by Jake) |
+| M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
 | 15 | What Is JDM? Car Culture Explained | what is jdm | car-culture | Not checked (big sites compete) |
 | 15a | What Does a Downpipe Do? Catted vs Catless Explained | downpipe (+ "catless downpipe" 5,400 / 14) | gear-and-parts | 9,900 / 21 |
 | 17 | Best Floor Jacks and Jack Stands for Home Garages | best floor jack for home garage | gear-and-parts | Not checked |
