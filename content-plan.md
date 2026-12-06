@@ -10,7 +10,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
-| 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads and rotors | how-to | 1,300 / 31 (+ "how to change brake pads" 6,600 / 28, "how to change brake pads on car" 880 / 11), Ubersuggest Dec 5 |
+| 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads (+ "how to change brake pads and rotors" 1,300 / 31, "how to change brake pads on car" 880 / 11) | how-to | 6,600 / 28, Ubersuggest Dec 5 (main phrase switched at Jake's request; keep "and rotors" in the title) |
 | M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
 | 6 | The History of Drifting: From Japanese Mountain Passes to Formula Drift | history of drifting | car-culture | 40 / 25, Ubersuggest Dec 5 (very low search) |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
@@ -22,7 +22,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | M4 | Chevy Camaro 5th Gen (2010–2015) Common Problems and What to Check | 5th gen camaro problems | buyers-guides | no data for exact phrase; "5th gen camaro" 14,800 / 17, "5th gen camaro vs 6th gen" 390 / 32 (muscle, requested by Jake) |
 | 9 | How Much Does a Track Day Cost? | track day cost | how-to | Not checked |
 | 7 | Nissan 350Z Buyer's Guide: Common Problems and What to Check | 350z common problems | buyers-guides | 50 / 19–25 |
-| 10 | Cars and Coffee Etiquette: How Not to Be That Guy | cars and coffee etiquette | car-culture | Not checked |
+| 10 | Cars and Coffee Etiquette: How Not to Be That Guy | cars and coffee etiquette | car-culture | No Ubersuggest data Dec 5 (too few searches to track) |
 | 8a | S2000 Prices: What AP1 and AP2 Models Actually Sell For | s2000 price | buyers-guides | 590 / 32 (data post, see notes) |
 | 10a | What Is a Cat-Back Exhaust, and Is It Worth It? | cat back exhaust (+ "what is a cat back exhaust" 2,900 / 17) | gear-and-parts | 14,800 / 12 |
 | 11 | E46 BMW 330i Common Problems and What to Check Before Buying | e46 330i problems | buyers-guides | Not checked |
@@ -39,7 +39,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 18 | How to Bleed Your Brakes (One-Person and Two-Person Methods) | how to bleed brakes | how-to | Not checked |
 | 19 | Honda Civic Si Generations Explained: Which One to Buy | best civic si generation | buyers-guides | Not checked |
 | 20 | How Much Does a Miata LS Swap Cost? | miata ls swap cost | builds | 50 / 30 |
-| 21 | Why Pop-Up Headlights Disappeared | why did pop up headlights go away | car-culture | Not checked |
+| 21 | Why Pop-Up Headlights Disappeared | why did pop up headlights go away | car-culture | 70 / 32, Ubersuggest Dec 5 |
 | 21a | What Is a Stage 1 Tune? Gains, Costs and Risks | stage 1 tune | how-to | 1,300 / 14 |
 | 22 | Best Budget Coilovers for Miata | best budget coilovers miata | gear-and-parts | Not checked |
 | 23 | How to Do a Basic Alignment Check at Home | diy alignment | how-to | Not checked |
@@ -60,7 +60,7 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 38 | How to Prep Your Car for Winter Storage | how to store a car for winter | how-to | Not checked |
 | 39 | Mazda RX-8 Buyer's Guide: Is It Worth the Risk? | rx8 buyers guide | buyers-guides | Not checked |
 | 40 | C10 Truck LS Swap Cost | ls swap cost c10 | builds | 30–40 / 14 |
-| 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | Not checked |
+| 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | 1,000 / 33, Ubersuggest Dec 5 (+ "best sleeper cars under 5k" 140 / 25) |
 | 42 | Best Car Detailing Kits for Beginners | best car detailing kit for beginners | gear-and-parts | Not checked |
 | 43 | How to Read a Dyno Sheet | how to read a dyno sheet | how-to | Not checked |
 | 44 | Ford Ranger as a Project Truck: Buyer's Guide | ford ranger project truck | buyers-guides | Not checked |
