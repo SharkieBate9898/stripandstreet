@@ -10,7 +10,6 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
-| 5 | How to Do Your Own Brake Pads and Rotors | how to change brake pads (+ "how to change brake pads and rotors" 1,300 / 31, "how to change brake pads on car" 880 / 11) | how-to | 6,600 / 28, Ubersuggest Dec 5 (main phrase switched at Jake's request; keep "and rotors" in the title) |
 | M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
 | 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | 1,000 / 33, Ubersuggest Dec 5 (+ "best sleeper cars under 5k" 140 / 25; moved up Dec 5 at Jake's request) |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
@@ -105,6 +104,7 @@ These are "link magnet" posts: original price data other sites, forums and repor
 
 | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|
+| [How to Change Brake Pads and Rotors](/how-to-change-brake-pads-and-rotors/) (done, published Dec 6, 2026) | how to change brake pads | how-to | 6,600 / 28 |
 | [GTA 6 Cars in Real Life: The JDM Cars](/gta-6-jdm-cars-real-life/) | gta 6 jdm cars | car-culture | Not checked |
 | [Do Cold Air Intakes Work?](/do-cold-air-intakes-work/) | what cold air intake do / do cold air intakes work | gear-and-parts | 4,400 / 7 |
 | [Subaru BRZ vs Mazda Miata](/brz-vs-miata/) | brz vs miata | buyers-guides | 480 / 22 |
