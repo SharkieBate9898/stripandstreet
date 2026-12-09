@@ -1,8 +1,8 @@
 ---
 title: "LS Swap Cost: Real Budgets From $3,500 to $25,000+"
-description: "What an LS swap really costs: engine, wiring, mounts, fuel, cooling and labor. Junkyard 5.3, mid-range and crate LS3 budgets with real prices."
+description: "What an LS swap really costs: engine, wiring, mounts, fuel, cooling and shop labor. Junkyard 5.3 vs 6.0 vs LS3, how long it takes, and three real budgets."
 pubDate: 2026-11-15
-updatedDate: 2026-12-01
+updatedDate: 2026-12-09
 category: builds
 tags: [ls-swap, engine-swap, v8, budget, project-car, chevrolet]
 keyword: "ls swap cost"
@@ -11,6 +11,12 @@ heroAlt: "Engine bay of a 1969 Chevy Nova with the hood open"
 heroCredit: "Roger Starnes Sr"
 heroCreditUrl: "https://unsplash.com/photos/the-engine-compartment-of-a-car-with-the-hood-open-YnrGtZsqL2E"
 faq:
+  - q: "What is an LS swap?"
+    a: "An LS swap means putting a GM LS-family V8, the engines GM used from 1997 to 2020 in Corvettes, Camaros and millions of trucks and SUVs, into a car that didn't come with one. People do it because the engines are cheap, compact, reliable and easy to make power with."
+  - q: "Is a 5.3 or 6.0 better for an LS swap?"
+    a: "The 5.3 is the budget pick: it's the most common and cheapest to find, and GM rated the truck LM7 at roughly 270 to 295 hp. The iron-block 6.0 (LQ4 and LQ9) costs more, usually $800 to $2,000 used, but makes more torque, about 360 to 380 lb-ft from the factory, and handles boost well. Both are heavy iron blocks."
+  - q: "How long does an LS swap take?"
+    a: "Longer than most people plan for. One cost guide puts a DIY swap at 80 to over 200 hours depending on experience and fabrication, and shops typically quote 60 to 150 hours. A car with a complete bolt-in kit sits at the low end; anything that needs custom mounts or exhaust sits at the high end."
   - q: "How much does a cheap LS swap cost?"
     a: "If you pull a 5.3 yourself, keep the factory computer, use a bolt-in mount kit and do all the work at home, our line-item estimate lands around $3,500 to $9,000 as of November 2026. A self-serve yard in North Carolina lists a complete fuel-injected engine at $379.99 plus a $54.99 core charge, but the engine is the cheap part. Wiring, mounts, fuel, cooling and the driveshaft add up fast."
   - q: "How much does a shop charge to do an LS swap?"
@@ -23,7 +29,7 @@ faq:
 
 "Just LS swap it" is the most common advice in car culture, and for good reason. GM's LS V8s are compact, tough, everywhere and cheap to make power with. But the number people quote for an LS swap is almost always the price of the engine, and the engine is often the cheapest part of the job.
 
-This guide breaks an LS swap into every line item that actually shows up on your credit card statement, then adds them up into three realistic budgets. All prices are as of November 2026 and come from current retailer listings and published cost guides. Where we're giving a range we built ourselves by adding those numbers up, we say so.
+This guide explains which engine to pick, breaks an LS swap into every line item that actually shows up on your credit card statement, then adds them up into three realistic budgets. All prices are as of November 2026 and come from current retailer listings and published cost guides. Where we're giving a range we built ourselves by adding those numbers up, we say so.
 
 ## The short answer
 
@@ -34,6 +40,22 @@ This guide breaks an LS swap into every line item that actually shows up on your
 | New crate LS3 with professional install | A shop | $20,000 and up |
 
 The Olds Club's November 2026 cost guide lands in the same territory: $5,000 to $10,000 for an entry-level DIY build, $12,000 to $22,000 for a mid-range build, and $25,000 to $60,000+ for a full build with shop installation. The swing between those numbers comes down to three things: which engine, how much of the work you do yourself, and whether your car has a bolt-in kit or needs fabrication.
+
+## What is an LS swap?
+
+An LS swap means putting one of GM's LS-family V8s into a car that didn't come with one. GM built these engines from 1997 to 2020 in two generations (Gen III and Gen IV), in everything from Corvettes and Camaros to Silverados, Tahoes and Escalades. Because millions of trucks used them, used engines are everywhere and cheap, and the aftermarket has parts to fit them into almost anything.
+
+## Which LS engine should you swap?
+
+Most budget swaps use one of three engines. Power figures are GM's factory ratings, which varied by year and vehicle.
+
+| Engine | Size and block | Factory power | Used price (see table below) | Best for |
+|---|---|---|---|---|
+| LM7 5.3 (1999–2007 trucks) | 5.3L, iron block | About 270–295 hp, 315–335 lb-ft | $200–$1,500 | The cheapest swap, street cars, first-timers |
+| LQ4 / LQ9 6.0 (trucks, SUVs, Escalade) | 6.0L, iron block | About 300–345 hp, 360–380 lb-ft | $800–$2,000 | More torque, trucks, turbo builds |
+| LS3 6.2 (Camaro SS, Corvette; also sold new) | 6.2L, aluminum block | About 430 hp, 425 lb-ft (Chevrolet Performance crate rating) | About $8,100 new long block | Big power with less weight, bigger budgets |
+
+The truck engines' iron blocks are heavy, which matters in a small car like a Miata. The LQ9 is essentially a higher-compression LQ4, with flat-top pistons in place of the LQ4's dished ones. The truck engines are Gen III with a 24x crank trigger, while the LS3 is Gen IV with a 58x trigger, which decides which harness and computer you buy (more on that below).
 
 ## Line item 1: The engine
 
@@ -116,6 +138,22 @@ If a shop does it, labor is usually the biggest line on the bill:
 - **Olds Club (November 2026):** 60 to 120 hours at $150 to $200 an hour for a classic-car swap, or $12,000 to $25,000 in labor alone.
 
 The difference comes down to the car. A platform with mature bolt-in kits takes far less time than one that needs mounts, a crossmember and an exhaust built from scratch.
+
+## How long does an LS swap take?
+
+Plan for more time than you think. One 2026 cost guide puts a DIY swap at **80 to over 200 hours** depending on your experience and how much fabrication your car needs, and shop labor at 80 to 150 hours or more. The Olds Club guide's 60 to 120 shop hours lands in the same range.
+
+At 10 hours a weekend, that's roughly two to five months of weekends for a first DIY swap (our math). A car with a complete bolt-in kit sits at the fast end. A car that needs custom mounts, a crossmember or exhaust built from scratch sits at the slow end.
+
+## Does your car have a swap kit?
+
+This is the single biggest factor in what your swap costs. Before you buy an engine, check whether complete kits exist for your chassis. A few examples of where to look:
+
+- **Holley Swap Essentials kits** cover a long list of cars and trucks in the levels shown above.
+- **Hedman's "LS Swap-in-a-Box"** (with TransDapt and Hamburger's) was built for classic GM A-bodies like the Chevelle and Cutlass.
+- **BRP Hot Rods** sells configurable kits for platforms like the 1991–96 GM B-body (Caprice and Impala SS).
+
+If you find mounts, an oil pan, headers and a crossmember made for your car, you're looking at the budget numbers in this guide. If you can't, get a fabrication quote before you buy anything.
 
 ## Three budgets, added up
 
