@@ -11,12 +11,19 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
 | M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
+| C1 | LS Swap Wiring Harness: Factory vs Standalone vs Aftermarket ECU (What Each Costs) | ls swap wiring harness | builds | 1,600 / 14, Ubersuggest Dec 9 (cluster, see notes) |
 | 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | 1,000 / 33, Ubersuggest Dec 5 (+ "best sleeper cars under 5k" 140 / 25; moved up Dec 5 at Jake's request) |
+| C2 | Best Project Cars Under $5,000 | best project cars under 5000 | buyers-guides | Not checked (Ubersuggest daily limit Dec 9; cluster, see notes) |
 | 6b | Miata Prices: What Every Generation Actually Sells For (NA, NB, NC, ND) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 (data post, see notes) |
+| C3 | 5.3 vs 6.0 LS: Which Junkyard Engine Should You Swap? | 5.3 vs 6.0 | builds | 390 / 13, Ubersuggest Dec 9 (cluster, see notes) |
 | 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
+| C4 | What to Check Before Buying a Project Car | what to look for when buying a project car | how-to | Not checked (cluster, see notes) |
 | M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | 720 / 37 (muscle, requested by Jake) |
+| C5 | Best Cars to LS Swap (and What Each Swap Costs) | best cars to ls swap | builds | 260 / 38, Ubersuggest Dec 9 (cluster, see notes) |
 | M1 | Fox Body Mustang Buyer's Guide: Common Problems and What to Check | fox body mustang buyers guide (+ "fox body mustang common problems") | buyers-guides | Ubersuggest Dec 5: no data for exact phrase; "fox body mustang" 74,000 / 42, "fox body mustang years" 1,600 / 44 (muscle, requested by Jake) |
+| C6 | How to Buy a Junkyard 5.3: Pulling, Testing and What to Grab | junkyard 5.3 | how-to | Not checked (cluster, see notes) |
 | M3 | Coyote Swap a Fox Body Mustang: What It Really Costs | coyote swap into fox body (+ "coyote swap fox" 1,000 / 28, "coyote swap" 880 / 31) | builds | 880 / 18, Ubersuggest Dec 5 (muscle, requested by Jake) |
+| C7 | First Mods for a Project Car, in the Right Order | first mods for project car | builds | Not checked (cluster, see notes) |
 | 8 | Best Budget Track Day Brake Pads | best track day brake pads | gear-and-parts | Not checked |
 | M4 | Chevy Camaro 5th Gen (2010–2015) Common Problems and What to Check | 5th gen camaro problems | buyers-guides | no data for exact phrase; "5th gen camaro" 14,800 / 17, "5th gen camaro vs 6th gen" 390 / 32 (muscle, requested by Jake) |
 | 9 | How Much Does a Track Day Cost? | track day cost | how-to | Not checked |
@@ -63,6 +70,13 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 | 42 | Best Car Detailing Kits for Beginners | best car detailing kit for beginners | gear-and-parts | Not checked |
 | 43 | How to Read a Dyno Sheet | how to read a dyno sheet | how-to | Not checked |
 | 44 | Ford Ranger as a Project Truck: Buyer's Guide | ford ranger project truck | buyers-guides | Not checked |
+
+### Notes for cluster posts (C1–C7), requested by Jake Dec 9, 2026
+These build out the site's two best performers in Search Console, /ls-swap-cost/ and /best-project-cars-for-beginners/, so Google sees Strip and Street as the place for LS swaps and first project cars.
+- **Every C post links to its pillar** in the first few paragraphs and again near the end: C1, C3, C5, C6 → [/ls-swap-cost/](/ls-swap-cost/); C2, C4, C7 → [/best-project-cars-for-beginners/](/best-project-cars-for-beginners/). Link C posts to each other where it fits (C3 ↔ C6, C1 ↔ C3, C2 ↔ C4 ↔ C7).
+- **After publishing, add a link back from the pillar** in the section that matches (e.g. C1 from the LS post's "Wiring and engine management" section, C3 from "Which LS engine should you swap?", C6 from "Line item 1: The engine", C5 from "Does your car have a swap kit?"; C2/C4/C7 from the project cars post's buying and "first mods" parts). One sentence, natural anchor text.
+- Prices follow POSTING.md: current sources, named, with the month checked. C1 should compare factory-harness rework vs a standalone harness (PSI, ICT Billet) vs an aftermarket ECU (Holley Terminator X) and explain 24x/58x and drive-by-wire; C3 uses GM factory ratings and current used-engine prices; C5 only lists cars with real swap-kit support and links our per-car LS posts (#20, #25, #30, #35) once they exist.
+- C2 prices must come from current listings or price guides for each car; skip any car whose clean examples don't fit under $5,000.
 
 ### Notes for muscle car posts (M1–M5 and #16), requested by Jake Dec 5, 2026
 - Jake asked for more muscle car coverage. Search numbers checked in Ubersuggest Dec 5; Challenger vs Charger and the 5th-gen Camaro moved up for their strong numbers, S197 vs S550 moved back. Keep these spread out (roughly one in every 2–3 posts) and keep rotating categories.
