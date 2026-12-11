@@ -10,7 +10,6 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
-| M5 | Dodge Challenger vs Charger: Which One Should You Buy? | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) (muscle, requested by Jake) |
 | C1 | LS Swap Wiring Harness: Factory vs Standalone vs Aftermarket ECU (What Each Costs) | ls swap wiring harness | builds | 1,600 / 14, Ubersuggest Dec 9 (cluster, see notes) |
 | 41 | Sleeper Cars: The Best Budget Cars That Surprise People | best sleeper cars | car-culture | 1,000 / 33, Ubersuggest Dec 5 (+ "best sleeper cars under 5k" 140 / 25; moved up Dec 5 at Jake's request) |
 | C2 | Best Project Cars Under $5,000 | best project cars under 5000 | buyers-guides | Not checked (Ubersuggest daily limit Dec 9; cluster, see notes) |
@@ -118,6 +117,7 @@ These are "link magnet" posts: original price data other sites, forums and repor
 
 | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|
+| [Dodge Challenger vs Charger: Which One Should You Buy?](/challenger-vs-charger/) (done, published Dec 11, 2026) | challenger vs charger | buyers-guides | 8,100 / 20 (+ "dodge challenger vs charger" 5,400 / 25) |
 | [How to Change Brake Pads and Rotors](/how-to-change-brake-pads-and-rotors/) (done, published Dec 6, 2026) | how to change brake pads | how-to | 6,600 / 28 |
 | [GTA 6 Cars in Real Life: The JDM Cars](/gta-6-jdm-cars-real-life/) | gta 6 jdm cars | car-culture | Not checked |
 | [Do Cold Air Intakes Work?](/do-cold-air-intakes-work/) | what cold air intake do / do cold air intakes work | gear-and-parts | 4,400 / 7 |

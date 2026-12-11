@@ -115,7 +115,7 @@ Doubling your engine's power without touching anything else is how cars end up o
 
 ## So which should you buy?
 
-If you want a car that feels like it came from the factory with a bigger engine, with instant response, a predictable power curve and a cleaner install, get a **supercharger**. They're especially popular on V8 muscle cars, where bolt-on kits are well developed and the extra drag barely registers.
+If you want a car that feels like it came from the factory with a bigger engine, with instant response, a predictable power curve and a cleaner install, get a **supercharger**. They're especially popular on V8 muscle cars, where bolt-on kits are well developed and the extra drag barely registers. Dodge even built them that way from the factory: the Hellcat versions of the Challenger and Charger use a supercharged 6.2-liter Hemi (we compare the two cars in our [Challenger vs Charger buyer's guide](/challenger-vs-charger/)).
 
 If you want the most power for your money, don't mind a little lag, and are comfortable with exhaust work and oil lines, get a **turbo**. It's the more efficient choice and the one with the higher ceiling, which is why it dominates on small-displacement cars like the Miata.
 

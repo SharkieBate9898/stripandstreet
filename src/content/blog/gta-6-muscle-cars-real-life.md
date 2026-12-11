@@ -85,7 +85,7 @@ The Buffalo is GTA's modern Charger, and the Buffalo STX is the muscle-class ver
 
 **The real car.** The modern Charger was a four-door sedan with a V8 option, which made it a rare thing: a muscle car with room for the whole family. The supercharged SRT Hellcat arrived in Dodge's lineup in 2015 at 707 hp, and the Charger Hellcats ranged from 717 hp up to 807 hp in Redeye form, according to Kelley Blue Book. The 2023 model year was the last for the Hellcats and the V8 Charger sedan.
 
-If you're curious why a blower makes that kind of power without lag, we covered it in [Turbo vs Supercharger](/turbo-vs-supercharger/).
+If you're curious why a blower makes that kind of power without lag, we covered it in [Turbo vs Supercharger](/turbo-vs-supercharger/). And if you're torn between the real Charger and its two-door sibling, our [Challenger vs Charger buyer's guide](/challenger-vs-charger/) breaks down the differences and what used ones cost.
 
 ## Imponte Phoenix vs. Pontiac Firebird
 
