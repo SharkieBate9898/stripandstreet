@@ -101,7 +101,7 @@ On top of the kit, budget for:
 - **Tuning and a dyno session** to make sure the air-fuel ratio and timing are safe.
 - **Premium fuel.** Boosted engines generally need it to avoid knock.
 
-If you're piecing together a budget build, our [best first project cars guide](/best-project-cars-for-beginners/) and [LS swap cost breakdown](/ls-swap-cost/) cover how quickly "just one more part" adds up.
+If you're piecing together a budget build, our [best first project cars guide](/best-project-cars-for-beginners/) and [LS swap cost breakdown](/ls-swap-cost/) cover how quickly "just one more part" adds up. Wiring alone can surprise you, which is why we broke out [LS swap wiring harness costs](/ls-swap-wiring-harness/) separately.
 
 ## Don't forget the rest of the car
 

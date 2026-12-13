@@ -90,7 +90,7 @@ Two details trip people up:
 - **24x vs 58x.** Most Gen III engines use a 24x crank reluctor and most Gen IV engines use 58x, and harnesses and ECUs are sold for one or the other. PSI, for example, sells separate 24X and 58X harnesses. Know which engine you have before you order.
 - **Drive-by-wire vs cable.** Match the harness and computer to the throttle body you're actually running.
 
-Budget roughly $850 to $1,200 for a factory-computer setup with a new harness and tune, or $1,600 and up for a Terminator X (our estimates from the prices above).
+Budget roughly $850 to $1,200 for a factory-computer setup with a new harness and tune, or $1,600 and up for a Terminator X (our estimates from the prices above). Our [LS swap wiring harness guide](/ls-swap-wiring-harness/) compares every option in detail, including reworking the factory harness and which Terminator X version you actually need.
 
 ## Line item 3: Mounts, crossmember and oil pan
 
