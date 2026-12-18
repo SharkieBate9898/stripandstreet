@@ -59,7 +59,7 @@ The truck engines' iron blocks are heavy, which matters in a small car like a Mi
 
 ## Line item 1: The engine
 
-The reason everybody swaps LS engines is that GM put them in millions of trucks and SUVs. The iron-block truck engines, especially the 5.3, are the budget favorite.
+The reason everybody swaps LS engines is that GM put them in millions of trucks and SUVs. The iron-block truck engines, especially the 5.3, are the budget favorite. GM also put LS V8s in a few family sedans and SUVs, which is why several of them make our list of the [best sleeper cars](/best-sleeper-cars/).
 
 | Engine option | Typical price (as of Nov 2026) | Source |
 |---|---|---|
