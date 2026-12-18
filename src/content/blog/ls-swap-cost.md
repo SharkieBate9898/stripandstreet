@@ -2,7 +2,7 @@
 title: "LS Swap Cost: Real Budgets From $3,500 to $25,000+"
 description: "What an LS swap really costs: engine, wiring, mounts, fuel, cooling and shop labor. Junkyard 5.3 vs 6.0 vs LS3, how long it takes, and three real budgets."
 pubDate: 2026-11-15
-updatedDate: 2026-12-09
+updatedDate: 2026-12-17
 category: builds
 tags: [ls-swap, engine-swap, v8, budget, project-car, chevrolet]
 keyword: "ls swap cost"
@@ -149,7 +149,7 @@ At 10 hours a weekend, that's roughly two to five months of weekends for a first
 
 This is the single biggest factor in what your swap costs. Before you buy an engine, check whether complete kits exist for your chassis. A few examples of where to look:
 
-- **Holley Swap Essentials kits** cover a long list of cars and trucks in the levels shown above.
+- **[Holley Swap Essentials kits](#affiliate)** cover a long list of cars and trucks in the levels shown above.
 - **Hedman's "LS Swap-in-a-Box"** (with TransDapt and Hamburger's) was built for classic GM A-bodies like the Chevelle and Cutlass.
 - **BRP Hot Rods** sells configurable kits for platforms like the 1991–96 GM B-body (Caprice and Impala SS).
 
@@ -183,10 +183,10 @@ A new LS3 long block alone is about $8,100. Add the parts it doesn't include, a 
 
 ## The costs nobody puts in the budget
 
-- **Gaskets and seals.** A junkyard engine is the perfect time for a rear main seal, valve cover gaskets and a fresh water pump.
+- **Gaskets and seals.** A junkyard engine is the perfect time for a rear main seal, [valve cover gaskets](#affiliate) and a fresh [water pump](#affiliate).
 - **Fluids, fittings and hardware.** Individually cheap. Together, a few hundred dollars.
 - **Tuning time.** Even a good base tune needs refinement once the car is running.
-- **Brakes and suspension.** More power and a heavier engine can mean the old brakes and springs aren't enough anymore. Our [coilovers vs lowering springs guide](/coilovers-vs-lowering-springs/) covers the suspension side.
+- **Brakes and suspension.** More power and a heavier engine can mean the old brakes and springs aren't enough anymore. Tire Rack sells <a href="https://www.jdoqocy.com/click-101929748-15734228?url=https%3A%2F%2Fwww.tirerack.com%2Fbrakes%2Fbrands%2Fhawk" rel="sponsored nofollow noopener" target="_blank">Hawk performance brake pads</a> for most swap-friendly cars, and our [coilovers vs lowering springs guide](/coilovers-vs-lowering-springs/) covers the suspension side.
 - **Emissions and registration.** Rules vary a lot by state. In places with strict emissions laws, a swapped car may need to meet the standards of the engine's model year with all its emissions equipment. Check your state's rules before you buy anything.
 
 Our advice: whatever your parts list adds up to, set aside another 15 to 20 percent for the stuff you forgot.

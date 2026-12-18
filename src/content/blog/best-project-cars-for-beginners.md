@@ -44,8 +44,8 @@ Before the list, here's what we're judging on:
 **Don't spend your whole budget on the car.** Plan for 60–70% on the purchase and keep the rest for:
 
 - Fluids, filters, belts and spark plugs
-- A set of <a href="https://www.jdoqocy.com/click-101929748-15734228?url=https%3A%2F%2Fwww.tirerack.com%2F" rel="sponsored nofollow noopener" target="_blank">decent tires</a>
-- Brakes (pads, rotors, fluid)
+- A set of <a href="https://www.jdoqocy.com/click-101929748-15734228?url=https%3A%2F%2Fwww.tirerack.com%2Ftires%2Fsummer" rel="sponsored nofollow noopener" target="_blank">decent summer tires</a>
+- Brakes: <a href="https://www.jdoqocy.com/click-101929748-15734228?url=https%3A%2F%2Fwww.tirerack.com%2Fbrakes%2Fbrands%2Fhawk" rel="sponsored nofollow noopener" target="_blank">performance pads like Hawk</a>, rotors and fresh fluid
 - The thing that breaks the first month (something always does)
 
 A $10,000 budget means shopping for a $6,000–$7,000 car. Trust us.
@@ -117,9 +117,9 @@ Old Civics are light, reliable and almost endlessly swappable. They taught a who
 You don't need a full shop. Start with:
 
 - A metric socket set (3/8" drive) and combination wrenches
-- A good floor jack and **two jack stands** (never work under a car on a jack alone)
-- A torque wrench
-- An OBD-II code reader (for 1996-and-newer cars)
+- A good floor jack and **two [jack stands](#affiliate)** (never work under a car on a jack alone)
+- A [torque wrench](#affiliate) for lug nuts and suspension bolts
+- An [OBD-II code reader](#affiliate) (for 1996-and-newer cars)
 - A drain pan, funnel, gloves and shop towels
 
 ## The bottom line
