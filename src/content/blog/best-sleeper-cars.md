@@ -53,7 +53,7 @@ If you want the most surprise per dollar, start here. From the outside, the 2006
 
 Prices are the best part. Kelley Blue Book's private-party values for a 2008 Impala SS in December 2026 ran from $3,680 in fair condition to $4,930 in excellent condition. Dealer listings run higher: a CarGurus search around Chicago showed SS listings from $6,500 (a 2009 with 155,000 miles) to $14,978 (a 2008 with about 60,000 miles).
 
-The catch is the drivetrain. It's front-wheel drive, and it uses a four-speed automatic, so it's not a burnout car and it's not a track car. Think of it as a comfortable, roomy commuter with a V8 that catches people off guard on an on-ramp. Check the transmission carefully on a test drive, since it's handling a lot of torque for a front-driver.
+The catch is the drivetrain. It's front-wheel drive, and it uses a four-speed automatic, so it's not a burnout car and it's not a track car. Think of it as a comfortable, roomy commuter with a V8 that catches people off guard on an on-ramp. Check the transmission carefully on a test drive, since it's handling a lot of torque for a front-driver. It also made our list of the [best project cars under $5,000](/best-project-cars-under-5000/) if you want a cheap V8 to learn on.
 
 ## The cheapest backup: Pontiac Grand Prix GTP
 

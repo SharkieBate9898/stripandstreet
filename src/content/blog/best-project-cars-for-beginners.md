@@ -48,7 +48,7 @@ Before the list, here's what we're judging on:
 - Brakes: <a href="https://www.jdoqocy.com/click-101929748-15734228?url=https%3A%2F%2Fwww.tirerack.com%2Fbrakes%2Fbrands%2Fhawk" rel="sponsored nofollow noopener" target="_blank">performance pads like Hawk</a>, rotors and fresh fluid
 - The thing that breaks the first month (something always does)
 
-A $10,000 budget means shopping for a $6,000–$7,000 car. Trust us.
+A $10,000 budget means shopping for a $6,000–$7,000 car. Trust us. Working with less? Our [best project cars under $5,000](/best-project-cars-under-5000/) list covers the cars that still fit a tight budget.
 
 ## 1. Mazda Miata (NA/NB): the default answer
 
