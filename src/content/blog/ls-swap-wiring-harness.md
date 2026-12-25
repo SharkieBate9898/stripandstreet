@@ -57,7 +57,7 @@ The crankshaft has a toothed reluctor wheel that tells the computer where the en
 
 That table comes from PSI Conversion's May 2026 guide to the two systems. PSI's quick ID tip: the crank sensor sits right above the starter, and a black connector means 24x while a gray connector means 58x.
 
-The two aren't interchangeable. PSI says a 24x harness on a 58x engine will crank and never fire. If you want to mix them, Lingenfelter makes a box that lets a 24x computer read a 58x signal, and going the other way usually means swapping the reluctor wheel and timing parts. There's no horsepower difference between the two, so this is purely about matching parts.
+The two aren't interchangeable. PSI says a 24x harness on a 58x engine will crank and never fire. If you want to mix them, Lingenfelter makes a box that lets a 24x computer read a 58x signal, and going the other way usually means swapping the reluctor wheel and timing parts. There's no horsepower difference between the two, so this is purely about matching parts. It's also one of the first things to check when you're choosing a donor engine, which is why it comes up in our [5.3 vs 6.0 guide](/5-3-vs-6-0-ls/).
 
 ### Drive-by-wire vs cable throttle
 

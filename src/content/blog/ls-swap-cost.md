@@ -55,7 +55,7 @@ Most budget swaps use one of three engines. Power figures are GM's factory ratin
 | LQ4 / LQ9 6.0 (trucks, SUVs, Escalade) | 6.0L, iron block | About 300–345 hp, 360–380 lb-ft | $800–$2,000 | More torque, trucks, turbo builds |
 | LS3 6.2 (Camaro SS, Corvette; also sold new) | 6.2L, aluminum block | About 430 hp, 425 lb-ft (Chevrolet Performance crate rating) | About $8,100 new long block | Big power with less weight, bigger budgets |
 
-The truck engines' iron blocks are heavy, which matters in a small car like a Miata. The LQ9 is essentially a higher-compression LQ4, with flat-top pistons in place of the LQ4's dished ones. The truck engines are Gen III with a 24x crank trigger, while the LS3 is Gen IV with a 58x trigger, which decides which harness and computer you buy (more on that below).
+The truck engines' iron blocks are heavy, which matters in a small car like a Miata. The LQ9 is essentially a higher-compression LQ4, with flat-top pistons in place of the LQ4's dished ones. The truck engines are Gen III with a 24x crank trigger, while the LS3 is Gen IV with a 58x trigger, which decides which harness and computer you buy (more on that below). If you're stuck between the two truck engines, our [5.3 vs 6.0 comparison](/5-3-vs-6-0-ls/) breaks down every version you'll find in the yard and what each costs used.
 
 ## Line item 1: The engine
 
