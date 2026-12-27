@@ -107,6 +107,8 @@ A few things push prices up:
 
 *Treat these as a starting point. Prices vary a lot by region and condition, so compare against local listings and recent auction results.*
 
+For sold results, special-edition values and NC and ND prices too, see our full [Miata price guide](/miata-price/).
+
 ## Parts interchange: the secret weapon
 
 One of the best things about NA and NB Miatas is how much they share. **The suspension pickup points are the same**, so many coilovers, sway bars and suspension parts fit both. A lot of 1.8 engine parts interchange too. That means huge parts availability and lots of used parts for sale from people upgrading theirs.

@@ -37,7 +37,7 @@ This guide covers the **mods that actually matter, in the order that makes sense
 | ND1 | 2016–2018 | 155 hp |
 | ND2 | 2019+ | 181 hp |
 
-The NA and NB share a lot of parts, including suspension mounting points, so most of the advice below applies to both. The ND is a different car with its own parts catalog.
+The NA and NB share a lot of parts, including suspension mounting points, so most of the advice below applies to both. The ND is a different car with its own parts catalog. Still shopping? Our [Miata price guide](/miata-price/) shows what each generation sells for right now.
 
 ## Step 0: Maintenance (seriously)
 
