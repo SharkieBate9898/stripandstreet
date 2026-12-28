@@ -132,3 +132,9 @@ These are "link magnet" posts: original price data other sites, forums and repor
 | [Your First Autocross](/first-autocross/) | first autocross | how-to | No Ubersuggest data (Nov 2026) |
 | [Coilovers vs Lowering Springs](/coilovers-vs-lowering-springs/) | coilovers vs lowering springs | gear-and-parts | 1,900 / 15 |
 | [How Much Does an LS Swap Cost?](/ls-swap-cost/) | ls swap cost | builds | 320 / 16 |
+
+### Title test: /ls-swap-cost/ (changed Dec 28, 2026)
+- Old title: "LS Swap Cost: Real Budgets From $3,500 to $25,000+"
+- New title: "LS Swap Cost (2027): What It Really Takes, From $3,500" (description rewritten too)
+- Baseline, Dec 21–27: 2 clicks, 519 impressions, 0.4% CTR, position 8.2. (Dec 14–20: 2 clicks, 660 impressions, 0.3%, 7.6.)
+- Compare the 2–3 weeks after Google picks up the new title. Goal: CTR above 1% at a similar position.

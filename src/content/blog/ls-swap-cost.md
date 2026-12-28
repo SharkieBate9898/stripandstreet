@@ -1,8 +1,8 @@
 ---
-title: "LS Swap Cost: Real Budgets From $3,500 to $25,000+"
-description: "What an LS swap really costs: engine, wiring, mounts, fuel, cooling and shop labor. Junkyard 5.3 vs 6.0 vs LS3, how long it takes, and three real budgets."
+title: "LS Swap Cost (2027): What It Really Takes, From $3,500"
+description: "A DIY junkyard 5.3 swap starts around $3,500; a crate LS3 build tops $20,000. Line-by-line costs for engine, wiring, mounts, fuel and shop labor."
 pubDate: 2026-11-15
-updatedDate: 2026-12-17
+updatedDate: 2026-12-28
 category: builds
 tags: [ls-swap, engine-swap, v8, budget, project-car, chevrolet]
 keyword: "ls swap cost"
