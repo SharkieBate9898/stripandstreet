@@ -43,7 +43,7 @@ A quick ground rule: the in-game cars below all showed up in Rockstar's official
 
 ## Vapid Dominator vs. Ford Mustang
 
-The Dominator has been GTA's Mustang for years, and it's back in GTA 6 in several flavors. Car lists match the base Dominator to the Mustang, the Dominator GT to the Mustang convertible, and the Dominator '67 to the first-generation car. There's even a Dominator '67 Buggy in the Ultimate Edition, which is a very GTA thing to do to a classic pony car.
+The Dominator has been GTA's Mustang for years, and it's back in GTA 6 in several flavors. Car lists match the base Dominator to the Mustang, the Dominator GT to the Mustang convertible, and the Dominator '67 to the first-generation car. There's even a Dominator '67 Buggy in the Ultimate Edition, which is a very GTA thing to do to a classic pony car. This one's personal for me: my dad had a 1969 Mustang, and that car is a big part of why Strip and Street exists.
 
 ![Teal classic Ford Mustang parked on the side of a road](https://images.unsplash.com/photo-1540929562752-e789ec6239d0?w=1200&q=80&auto=format&fit=crop)
 *A classic first-generation Ford Mustang. Photo: [Mike Von](https://unsplash.com/photos/teal-classic-ford-mustang-parked-on-side-of-road-YBEyahCAcHU) on Unsplash*

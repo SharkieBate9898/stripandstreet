@@ -47,3 +47,9 @@ Before picking an Unsplash photo, check `public/photos/photos.json`. If one of S
 
 ## Author
 Posts are bylined to Jake Johnson automatically (src/consts.ts, AUTHOR). Write in first person plural ("we") as before, but where Jake has given first-hand notes for a topic (see "Jake's notes" in content-plan.md, if present), work them in as his experience, e.g. "When Jake shopped NBs, ...". Never invent first-hand experience.
+
+## Personal voice (Jake's notes)
+- Before writing, read `jake-notes.md`. It lists the only first-hand facts about Jake (his cars, his dad's '69 Mustang, Cars and Coffee, JDM tastes, dream car).
+- Where one of those facts genuinely fits the topic, add one or two first-person lines (e.g. in the intro or the relevant section). A short `> **Jake's take:** ...` blockquote is fine when it only restates facts from the notes.
+- **Never invent** experiences, builds, mods, prices Jake paid, trips, breakdowns or opinions he hasn't given. If a personal story would help but isn't in the notes, leave `<!-- JAKE: add your own experience with X here -->` in the markdown instead.
+- Don't force it: if nothing in the notes fits the topic, write the post without personal lines.

@@ -25,6 +25,8 @@ faq:
 
 Your first project car shouldn't be a dream car. It should be a **learning car**: cheap enough that mistakes don't hurt, simple enough that you can fix it in a driveway, and popular enough that every problem you hit has already been solved on a forum somewhere.
 
+> **Jake's take:** My dad was a car guy with a 1969 Mustang, and that's how I got into all this. The car I've wrenched on myself is my Honda Civic, which is exactly the kind of affordable, well-supported car this list is built around.
+
 **The short answer:** for most people, the best first project car is an NA or NB Mazda Miata. The E46 BMW 3 Series, Nissan 350Z, 2001–2010 Mustang GT and 1992–2000 Honda Civic are also great picks, depending on your budget and whether you want rear- or front-wheel drive. Below is how to pick one, plus what each of these costs in 2026.
 
 ## What makes a good beginner project car
@@ -93,7 +95,7 @@ Nothing beats the parts support of a Mustang. The 4.6L V8 in the New Edge (2001�
 
 **Typical price:** varies a lot. Clean, unmodified examples have gotten expensive, while tired ones are still cheap.
 
-Old Civics are light, reliable and almost endlessly swappable. They taught a whole generation how to wrench, and the parts and engine swap knowledge out there is unmatched.
+Old Civics are light, reliable and almost endlessly swappable. They taught a whole generation how to wrench, and the parts and engine swap knowledge out there is unmatched. I've owned a Civic and done some of my own work on it.
 
 **Great for:** learning engine swaps, autocross, efficient budget fun
 **Watch for:** rust (rear quarter panels), theft (they're a target, so budget for a steering lock), and questionable previous modifications. Unmodified cars are increasingly rare, so originality is worth paying for.

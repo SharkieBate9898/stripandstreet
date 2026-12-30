@@ -22,7 +22,7 @@ faq:
     a: "Honda rates the 2026 Civic Type R's turbocharged 2.0-liter four at 315 hp and 310 lb-ft, and it only comes with a six-speed manual."
 ---
 
-A couple of weeks ago we matched up the [muscle cars in GTA 6](/gta-6-muscle-cars-real-life/) with the real Mustangs, Challengers and Chevelles they're based on. The JDM side of the game deserved its own post, because Rockstar clearly has people on staff who grew up on Initial D, Fast and Furious and import magazines.
+A couple of weeks ago we matched up the [muscle cars in GTA 6](/gta-6-muscle-cars-real-life/) with the real Mustangs, Challengers and Chevelles they're based on. The JDM side of the game deserved its own post, because Rockstar clearly has people on staff who grew up on Initial D, Fast and Furious and import magazines. Full disclosure: I'm a big JDM fan myself, Supras and GT-Rs especially, so this one was fun to put together.
 
 Same rules as last time. GTA uses made-up brands: Annis is its Nissan, Karin is Toyota, Dinka is Honda, Maibatsu is Mitsubishi and Emperor is Lexus. Rockstar never says which real car a model is based on. The in-game cars below all appear in post-launch car guides for GTA 6, and the real-car matches are how those guides and players read them. Treat "looks inspired by" as exactly that.
 
@@ -36,7 +36,7 @@ Same rules as last time. GTA uses made-up brands: Annis is its Nissan, Karin is 
 | Dinka '85 Blista | Honda CR-X | 1984–1991 |
 | Dinka Sugoi | Honda Civic Type R | Current car |
 
-One notable no-show: there's no Supra. Car guides that went through every base model in the game say the Dinka Jester, GTA's long-running Supra stand-in, isn't in the launch lineup. The orange "Supra" you've seen in clips is a repainted Penumbra. More on that below.
+One notable no-show: there's no Supra. Car guides that went through every base model in the game say the Dinka Jester, GTA's long-running Supra stand-in, isn't in the launch lineup. The orange "Supra" you've seen in clips is a repainted Penumbra. As a Supra fan, that one hurts. More on that below.
 
 ## Annis Elegy '90 vs. Nissan Skyline GT-R (R32)
 

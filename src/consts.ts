@@ -23,10 +23,12 @@ export const AUTHOR = {
   role: 'Founder & Editor',
   photo: '',
   short:
-    'Jake Johnson founded Strip and Street in 2019 and grew it to more than 150,000 followers across Instagram and Facebook. He writes the site’s buyer’s guides, cost breakdowns and how-tos, and checks every price against real listings and sales.',
+    'Jake Johnson founded Strip and Street in 2019 and grew it to more than 150,000 followers across Instagram and Facebook. He got into cars through his dad, who had a 1969 Mustang, and has done his own work on his Honda Civic. He writes the site’s buyer’s guides, cost breakdowns and how-tos, and checks every price against real listings and sales.',
   // Longer bio for the author page. Each string is a paragraph.
   bio: [
-    'Jake Johnson founded Strip and Street in 2019 as a place to celebrate the cars people actually build, from driveway projects to budget track cars. It grew into a community of more than 150,000 enthusiasts across Instagram and Facebook.',
+    'Jake Johnson grew up around cars. His dad was a car guy who had a 1969 Mustang, and that’s what got Jake hooked.',
+    'He founded Strip and Street in 2019 as a place to celebrate the cars people actually build, from driveway projects to budget track cars. It grew into a community of more than 150,000 enthusiasts across Instagram and Facebook.',
+    'Jake has owned a Honda Civic, which he did some of his own work on, and a Nissan Frontier. He’s a big JDM fan, Supras and GT-Rs especially, and you’ll sometimes find him at Cars and Coffee. The dream car? A black Lamborghini.',
     'On the site, Jake writes buyer’s guides, cost breakdowns and how-tos for people building something of their own. Every price in a Strip and Street guide is checked against real listings, sales results or published price guides, with the source and date named.',
     'He’s based in Virginia. Got a correction, a build to feature or a question? Use the contact page.',
   ],

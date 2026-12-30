@@ -120,7 +120,7 @@ The real advantage is that you can learn on it and upgrade later. Most of the su
 
 Older 1992–2000 Civics are classics, but unmodified, clean ones are getting hard to find. The 2001–2005 car is the budget-friendly alternative. The 2005 EX uses a 1.7-liter four-cylinder rated at 127 hp, so it's not quick, but it's cheap to run, cheap to insure and easy to work on.
 
-It's the right pick if you want a reliable daily that teaches you fluids, brakes and suspension without surprises. The Civic Si hatchback from these years is the more fun version if you can find one.
+It's the right pick if you want a reliable daily that teaches you fluids, brakes and suspension without surprises. A Civic was one of my own cars, and I did some of my own work on it. The Civic Si hatchback from these years is the more fun version if you can find one.
 
 **Watch for:** the automatic transmission. Automatics in these years have a reputation for failing, so a manual car is the safer buy. On an automatic, look for slipping or harsh shifts, and ask for transmission service records.
 
