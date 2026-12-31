@@ -63,10 +63,10 @@ The range is wide because some shops sell cheap package deals and others price c
 
 ## Tools and parts you need
 
-- Floor jack, **two jack stands** and wheel chocks. Never work under or next to a car held up only by a jack. A good set of [jack stands](#affiliate) is cheap insurance.
+- Floor jack, **two jack stands** and wheel chocks. Never work under or next to a car held up only by a jack. A good set of <a href="https://advanceautoparts.rt8x.net/L0br9a" rel="sponsored nofollow noopener" target="_blank">jack stands</a> is cheap insurance.
 - Lug wrench or breaker bar, plus a ratchet and socket set
-- A **[torque wrench](#affiliate)** for the caliper bracket bolts and lug nuts
-- A C-clamp or **[brake caliper piston tool](#affiliate)**
+- A **<a href="https://advanceautoparts.rt8x.net/QYmekY" rel="sponsored nofollow noopener" target="_blank">torque wrench</a>** for the caliper bracket bolts and lug nuts
+- A C-clamp or **<a href="https://advanceautoparts.rt8x.net/Pz3k56" rel="sponsored nofollow noopener" target="_blank">brake caliper piston tool</a>**
 - Wire brush and brake cleaner
 - **High-temperature brake grease** for the slide pins and contact points
 - A bungee cord, zip tie or caliper hanger

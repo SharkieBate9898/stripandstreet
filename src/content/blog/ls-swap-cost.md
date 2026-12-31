@@ -183,7 +183,7 @@ A new LS3 long block alone is about $8,100. Add the parts it doesn't include, a 
 
 ## The costs nobody puts in the budget
 
-- **Gaskets and seals.** A junkyard engine is the perfect time for a rear main seal, [valve cover gaskets](#affiliate) and a fresh [water pump](#affiliate).
+- **Gaskets and seals.** A junkyard engine is the perfect time for a rear main seal, <a href="https://advanceautoparts.rt8x.net/AgJa4R" rel="sponsored nofollow noopener" target="_blank">valve cover gaskets</a> and a fresh <a href="https://advanceautoparts.rt8x.net/5k9L4n" rel="sponsored nofollow noopener" target="_blank">water pump</a>.
 - **Fluids, fittings and hardware.** Individually cheap. Together, a few hundred dollars.
 - **Tuning time.** Even a good base tune needs refinement once the car is running.
 - **Brakes and suspension.** More power and a heavier engine can mean the old brakes and springs aren't enough anymore. Tire Rack sells <a href="https://www.jdoqocy.com/click-101929748-15734228?url=https%3A%2F%2Fwww.tirerack.com%2Fbrakes%2Fbrands%2Fhawk" rel="sponsored nofollow noopener" target="_blank">Hawk performance brake pads</a> for most swap-friendly cars, and our [coilovers vs lowering springs guide](/coilovers-vs-lowering-springs/) covers the suspension side.

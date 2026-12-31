@@ -99,7 +99,7 @@ Once you're hooked, upgrading to a 200-treadwear tire is the single biggest step
 ## Tips to get the most out of autocross tires
 
 - **Use a second set of wheels.** Swap them at the event and save your street tires (and your autocross tires) from daily wear.
-- **Watch your pressures.** Start around the manufacturer's recommendation, then adjust between runs based on wear at the shoulders. Bring a good [tire pressure gauge](#affiliate).
+- **Watch your pressures.** Start around the manufacturer's recommendation, then adjust between runs based on wear at the shoulders. Bring a good <a href="https://advanceautoparts.rt8x.net/GbzqLE" rel="sponsored nofollow noopener" target="_blank">tire pressure gauge</a>.
 - **Rotate front to back if your car allows it**, because fronts often wear faster in autocross.
 - **Store them properly** in the off-season: clean, out of the sun and away from heat.
 - **Check the date code.** Even unused tires harden with age.

@@ -21,7 +21,7 @@ const toc = headings.filter((h) => h.depth === 2);
 const more = related(post, all);
 const url = new URL(`/${post.id}/`, Astro.site).href;
 const body = post.body ?? '';
-const hasAffiliate = body.includes('(#affiliate') || /amzn\.to|amazon\.com\/|tag=|jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com|tkqlhce\.com/.test(body);
+const hasAffiliate = body.includes('(#affiliate') || /amzn\.to|amazon\.com\/|tag=|rt8x\.net|jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com|tkqlhce\.com/.test(body);
 const image = d.heroImage ?? SITE.ogImage;
 
 const schema: object[] = [
@@ -115,9 +115,10 @@ const share = {
           // Affiliate links, made easier to spot:
           // 1. Any table whose first column links to a store gets a "Check price" button column.
           // 2. In-text affiliate links get a small store arrow (styled below).
-          const AFF = /(jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com|tkqlhce\.com|amzn\.to|amazon\.com)/;
+          const AFF = /(rt8x\.net|jdoqocy\.com|anrdoezrs\.net|dpbolvw\.net|kqzyfj\.com|tkqlhce\.com|amzn\.to|amazon\.com)/;
           const store = (a) => {
             try { const d = new URL(a.href).searchParams.get('url'); if (d && /tirerack/.test(d)) return 'Tire Rack'; } catch {}
+            if (/rt8x\.net|advanceautoparts/.test(a.hostname)) return 'Advance Auto Parts';
             return /amzn|amazon/.test(a.hostname) ? 'Amazon' : '';
           };
           document.querySelectorAll('.prose table').forEach((table) => {

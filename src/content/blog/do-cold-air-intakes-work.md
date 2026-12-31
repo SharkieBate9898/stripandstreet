@@ -117,7 +117,7 @@ If you've decided an intake fits your plans, a few tips:
 4. **Look for independent dyno results** on your platform. Owner forums and dyno shops beat ad copy.
 5. **Plan the tune at the same time** if you want real power, and ask your tuner which intake they support.
 
-A name-brand kit like a [K&N cold air intake](#affiliate) or an [AEM cold air intake](#affiliate) for your exact car is a safe starting point. Just keep your expectations at "nicer sound and a small bump," not "new car."
+A name-brand kit like a <a href="https://advanceautoparts.rt8x.net/VOqV1R" rel="sponsored nofollow noopener" target="_blank">K&N cold air intake</a> or an <a href="https://advanceautoparts.rt8x.net/VOqV1R" rel="sponsored nofollow noopener" target="_blank">AEM cold air intake</a> for your exact car is a safe starting point. Just keep your expectations at "nicer sound and a small bump," not "new car."
 
 ## The bottom line
 

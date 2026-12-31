@@ -18,6 +18,20 @@ Take the next unused topic from `content-plan.md` (once it exists) and mark it d
   - **Tire Rack (CJ, approved).** For tires, wheels, brakes and suspension Tire Rack sells, link straight to the product page with this deep link, writing it as raw HTML so it gets the right `rel`:
     `<a href="https://www.jdoqocy.com/click-101929748-15734228?url=ENCODED_TIRERACK_URL" rel="sponsored nofollow noopener" target="_blank">Product name</a>`
     `ENCODED_TIRERACK_URL` is the URL-encoded Tire Rack page, e.g. `https%3A%2F%2Fwww.tirerack.com%2Ftires%2Ffalken-azenis-rt660-plus`. Tire pages follow `https://www.tirerack.com/tires/<make>-<model>` (lowercase, hyphens, `+` becomes `-plus`). Only link a product page you are confident exists; otherwise link the brand page `https://www.tirerack.com/tires/brands/<make>`.
+  - **Advance Auto Parts (Impact, approved Dec 2026, 10% per online sale).** For tools, brakes, fluids, filters and engine parts. Use one of these ready-made tracking links (each already points at the right category page), written as raw HTML:
+    `<a href="https://advanceautoparts.rt8x.net/CODE" rel="sponsored nofollow noopener" target="_blank">Product name</a>`
+    | Product | CODE | Lands on |
+    |---|---|---|
+    | Jack stands | L0br9a | /c4/jack-stand |
+    | Torque wrench | QYmekY | /c4/torque-and-impact-wrench |
+    | OBD-II code reader / scanner | rE6b5G | /c4/code-readers-and-scanners |
+    | Brake tools (caliper piston tool etc.) | Pz3k56 | /c2/brake-tools |
+    | Water pump | 5k9L4n | /c4/water-pump |
+    | Engine gaskets (valve cover, head, etc.) | AgJa4R | /c2/engine-gaskets |
+    | Tire pressure gauge / portable inflator | GbzqLE | /c2/tire-tools |
+    | Cold air intake | VOqV1R | /c4/engine-cold-air-intake |
+    For any other Advance page, ask Jake to create a link in Impact (Create a link → Advance Auto Parts, media property stripandstreet.com); don't guess codes.
+  - **JEGS:** applied Dec 17, 2026, still pending. Swap parts (Holley kits, LS harnesses, Terminator X) stay as placeholders until approved.
   - Everything else: placeholder `[Product name](#affiliate)` until a real program is approved.
 
 ## 3. Add a photo (required)

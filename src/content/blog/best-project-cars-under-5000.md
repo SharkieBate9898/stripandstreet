@@ -143,7 +143,7 @@ The most common budget mistake is spending everything on the car. Aim for a car 
 - **A full fluid service:** oil, coolant, brake fluid, transmission and differential fluid.
 - **Tires.** Old or mismatched tires make any car feel worse than it is.
 - **Brakes.** Fresh pads, rotors and fluid. Our [brake pads and rotors guide](/how-to-change-brake-pads-and-rotors/) walks you through it.
-- **Basic tools.** A socket set, a floor jack, two [jack stands](#affiliate) and an [OBD-II code reader](#affiliate) will cover most early jobs.
+- **Basic tools.** A socket set, a floor jack, two <a href="https://advanceautoparts.rt8x.net/L0br9a" rel="sponsored nofollow noopener" target="_blank">jack stands</a> and an <a href="https://advanceautoparts.rt8x.net/rE6b5G" rel="sponsored nofollow noopener" target="_blank">OBD-II code reader</a> will cover most early jobs.
 - **The surprise repair.** Something always breaks in the first month.
 
 ## The bottom line

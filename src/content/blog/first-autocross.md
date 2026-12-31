@@ -73,8 +73,8 @@ You don't need to be an SCCA member to run a regional event. Non-members buy a w
 
 ### The stuff that makes the day better
 
-- [A good tire pressure gauge](#affiliate). You'll be changing pressures, and you want to read them accurately.
-- [A portable air compressor](#affiliate) or a way to add air. You'll likely run higher pressures than normal.
+- <a href="https://advanceautoparts.rt8x.net/GbzqLE" rel="sponsored nofollow noopener" target="_blank">A good tire pressure gauge</a>. You'll be changing pressures, and you want to read them accurately.
+- <a href="https://advanceautoparts.rt8x.net/GbzqLE" rel="sponsored nofollow noopener" target="_blank">A portable air compressor</a> or a way to add air. You'll likely run higher pressures than normal.
 - **Chalk or white shoe polish** to mark your tire sidewalls (more on that below).
 - **Closed-toe shoes.** Sandals aren't allowed, and thin-soled shoes are nicer for pedal feel anyway.
 - **Water, sunscreen, a hat, sunglasses and rain gear.** You'll be standing outside all day, often on hot asphalt.

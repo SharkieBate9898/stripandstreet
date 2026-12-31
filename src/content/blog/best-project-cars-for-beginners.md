@@ -119,9 +119,9 @@ Old Civics are light, reliable and almost endlessly swappable. They taught a who
 You don't need a full shop. Start with:
 
 - A metric socket set (3/8" drive) and combination wrenches
-- A good floor jack and **two [jack stands](#affiliate)** (never work under a car on a jack alone)
-- A [torque wrench](#affiliate) for lug nuts and suspension bolts
-- An [OBD-II code reader](#affiliate) (for 1996-and-newer cars)
+- A good floor jack and **two <a href="https://advanceautoparts.rt8x.net/L0br9a" rel="sponsored nofollow noopener" target="_blank">jack stands</a>** (never work under a car on a jack alone)
+- A <a href="https://advanceautoparts.rt8x.net/QYmekY" rel="sponsored nofollow noopener" target="_blank">torque wrench</a> for lug nuts and suspension bolts
+- An <a href="https://advanceautoparts.rt8x.net/rE6b5G" rel="sponsored nofollow noopener" target="_blank">OBD-II code reader</a> (for 1996-and-newer cars)
 - A drain pan, funnel, gloves and shop towels
 
 ## The bottom line
