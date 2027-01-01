@@ -57,7 +57,7 @@ But the Miata is about 500 pounds lighter. Run the numbers and the gap shrinks: 
 Where they really differ is feel:
 
 - **The Miata** is all about lightness. It rolls more, talks to you more, and feels fast at legal speeds. The 2.0 loves to rev to its 7,500 rpm redline, and with the top down it's an event even on a trip to the grocery store.
-- **The BRZ** is flatter, more planted and more serious. It feels like a small track car that happens to have a roof. The tS adds Brembo brakes and STI-tuned Hitachi dampers, and every manual BRZ gets a Torsen limited-slip differential.
+- **The BRZ** is flatter, more planted and more serious. It feels like a small track car that happens to have a roof. The tS adds Brembo brakes and STI-tuned Hitachi dampers, and every manual BRZ gets a Torsen [limited-slip differential](/limited-slip-differential/).
 
 If you're planning to do [your first autocross](/first-autocross/), either car is a great tool. Both are common in local classes, and setup advice is easy to find for both.
 

@@ -10,7 +10,6 @@ Search numbers are Ubersuggest estimates (US monthly searches / difficulty 0–1
 
 | # | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|---|
-| 6a | What Is a Limited Slip Differential (and Do You Need One)? | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
 | C4 | What to Check Before Buying a Project Car | what to look for when buying a project car | how-to | Not checked (cluster, see notes) |
 | M2 | Muscle Car vs Pony Car: What's the Difference? | muscle car vs pony car | car-culture | 720 / 37 (muscle, requested by Jake) |
 | C5 | Best Cars to LS Swap (and What Each Swap Costs) | best cars to ls swap | builds | 260 / 38, Ubersuggest Dec 9 (cluster, see notes) |
@@ -112,6 +111,7 @@ These are "link magnet" posts: original price data other sites, forums and repor
 
 | Post | Target search phrase | Category | Searches / difficulty |
 |---|---|---|---|
+| [What Is a Limited Slip Differential (and Do You Need One)?](/limited-slip-differential/) (6a, done, published Jan 1, 2027) | limited slip differential (+ "what is a limited slip differential") | gear-and-parts | 8,100 / 22 |
 | [Miata Prices: What Every Generation Sells For (NA, NB, NC, ND)](/miata-price/) (6b, done, published Dec 27, 2026) | miata price (+ "how much is a miata") | buyers-guides | 2,900 / 24 |
 | [5.3 vs 6.0 LS: Which Junkyard Engine Should You Swap?](/5-3-vs-6-0-ls/) (C3, done, published Dec 25, 2026) | 5.3 vs 6.0 | builds | 390 / 13, Ubersuggest Dec 9 |
 | [Best Project Cars Under $5,000](/best-project-cars-under-5000/) (C2, done, published Dec 20, 2026) | best project cars under 5000 | buyers-guides | Ubersuggest Dec 20: no data for exact phrase |

@@ -53,7 +53,7 @@ The NA is the one that started it all. It's simple, light and charming, and thos
 
 **1.6 vs 1.8:** The early **1.6-liter** cars (1990–1993) make 116 hp and love to rev. Some people prefer them for that character. The **1.8-liter** (1994–1997) is the performance pick, with more power and torque and more shared parts with later cars. The 1994 update also brought bigger brakes, extra chassis bracing and a Torsen limited-slip differential option. **1996–1997** cars got a small bump to 133 hp.
 
-**The R package:** On 1994-and-later 1.8 cars, the R package added Bilstein shocks, a Torsen LSD and sportier suspension. It's a great find, but assume the original shocks are worn out by now.
+**The R package:** On 1994-and-later 1.8 cars, the R package added Bilstein shocks, a Torsen LSD ([here's what a limited slip differential actually does](/limited-slip-differential/)) and sportier suspension. It's a great find, but assume the original shocks are worn out by now.
 
 **What to watch for on an NA:**
 - **Short-nose crankshaft (early 1990–1991 cars):** The first production run had a weaker crank nose. It's manageable if the crank bolt stays properly torqued, but ask about timing belt service history.
